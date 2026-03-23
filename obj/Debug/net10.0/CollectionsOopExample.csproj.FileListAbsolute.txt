@@ -1,0 +1,42 @@
+E:\example\bin\Debug\net10.0\CollectionsOopExample.exe
+E:\example\bin\Debug\net10.0\CollectionsOopExample.deps.json
+E:\example\bin\Debug\net10.0\CollectionsOopExample.runtimeconfig.json
+E:\example\bin\Debug\net10.0\CollectionsOopExample.dll
+E:\example\bin\Debug\net10.0\CollectionsOopExample.pdb
+E:\example\obj\Debug\net10.0\CollectionsOopExample.GeneratedMSBuildEditorConfig.editorconfig
+E:\example\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfoInputs.cache
+E:\example\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfo.cs
+E:\example\obj\Debug\net10.0\CollectionsOopExample.csproj.CoreCompileInputs.cache
+E:\example\obj\Debug\net10.0\CollectionsOopExample.dll
+E:\example\obj\Debug\net10.0\refint\CollectionsOopExample.dll
+E:\example\obj\Debug\net10.0\CollectionsOopExample.pdb
+E:\example\obj\Debug\net10.0\CollectionsOopExample.genruntimeconfig.cache
+E:\example\obj\Debug\net10.0\ref\CollectionsOopExample.dll
+E:\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.exe
+E:\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.deps.json
+E:\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.runtimeconfig.json
+E:\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.dll
+E:\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.pdb
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.GeneratedMSBuildEditorConfig.editorconfig
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfoInputs.cache
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfo.cs
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.csproj.CoreCompileInputs.cache
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.dll
+E:\UshakovMovieCatalog\obj\Debug\net10.0\refint\CollectionsOopExample.dll
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.pdb
+E:\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.genruntimeconfig.cache
+E:\UshakovMovieCatalog\obj\Debug\net10.0\ref\CollectionsOopExample.dll
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.exe
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.deps.json
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.runtimeconfig.json
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.dll
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\bin\Debug\net10.0\CollectionsOopExample.pdb
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfoInputs.cache
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfo.cs
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.csproj.CoreCompileInputs.cache
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.dll
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\refint\CollectionsOopExample.dll
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.pdb
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\CollectionsOopExample.genruntimeconfig.cache
+C:\Мама учит дочь\3 курс\Программирование на C#\UshakovMovieCatalog\obj\Debug\net10.0\ref\CollectionsOopExample.dll
